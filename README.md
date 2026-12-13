@@ -1,1 +1,1 @@
-I am Adam 👋
+hey, i'm adam 👋
